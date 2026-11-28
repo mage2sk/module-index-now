@@ -6,6 +6,8 @@ It is for store owners who want content changes reflected quickly in IndexNow-pa
 
 Product page: [kishansavaliya.com/magento-2-index-now.html](https://kishansavaliya.com/magento-2-index-now.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Submits the URL of a product, category or CMS page to IndexNow when it is saved or deleted in the admin.
