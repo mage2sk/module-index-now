@@ -111,7 +111,7 @@ The `panth_index_now_queue` table is removed by `setup:upgrade` after the module
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-index-now.html](https://kishansavaliya.com/magento-2-index-now.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-index-now/issues)
 
